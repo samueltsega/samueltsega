@@ -6,11 +6,11 @@ A responsive, accessible portfolio built with plain HTML, CSS, and JavaScript. I
 
 Open `index.html` and replace the following placeholders everywhere they appear:
 
-- `Your Name` and `YN` with your name and initials
-- `Your City, Country` with your location (optional)
-- `YOUR_EMAIL@example.com` with your professional email
-- `YOUR_GITHUB_USERNAME` with your GitHub username
-- `YOUR_LINKEDIN_USERNAME` with your LinkedIn profile username
+- `Samuel Debela` and `SD` with your name and initials
+- `Lilburn, usa with your location (optional)
+- `samuel.debela@outlook.com` with your professional email
+- `samueltsega` with your GitHub username
+- `linkedin.com/in/samuel-d-tsega` with your LinkedIn profile username
 - `YOUR_RESUME_ID` with the Google Docs document ID for your resume
 - Sample project repository links, descriptions, tools, and experience entries with your real information
 
